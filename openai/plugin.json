@@ -1,10 +1,10 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "cotrip",
-  "version": "0.9.0",
+  "version": "0.9.1",
   "description": "Connects ChatGPT and Codex to CoTrip with skills to build a trip day by day, spread places across days, link them with transport, review each day and prepare visits.",
   "author": {
-    "name": "CoTrip",
+    "name": "Willian Almeida Rodrigues",
     "url": "https://cotrip.wlln.dev"
   },
   "homepage": "https://cotrip.wlln.dev/agentes",
@@ -22,7 +22,7 @@
         "displayName": "CoTrip",
         "shortDescription": "Plan trips day by day",
         "longDescription": "CoTrip is a travel itinerary app: each trip has one day per date, and each day is an ordered list of places and day items (notes, alerts, transport legs and links), plus a list of places not yet planned.\n\nWith this plugin you can ask in chat to create a trip, add places from a conversation or a Google Maps link, spread them across days by area and opening hours, add transport between stops, reorder a day, review whether a day is too packed and write a visit guide for each place. Everything shows up in the CoTrip app on your phone.\n\nYou sign in with your CoTrip account and approve access once. Deleting places or day items always asks you first. Trip content is in Portuguese by default and follows the language you use.",
-        "developerName": "CoTrip",
+        "developerName": "Willian Almeida Rodrigues",
         "category": "Travel",
         "capabilities": [
           "Create and edit trips with one day per date",
