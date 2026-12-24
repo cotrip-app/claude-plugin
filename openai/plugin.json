@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "cotrip",
-  "version": "0.9.1",
+  "version": "0.9.2",
   "description": "Connects ChatGPT and Codex to CoTrip with skills to build a trip day by day, spread places across days, link them with transport, review each day and prepare visits.",
   "author": {
     "name": "Willian Almeida Rodrigues",

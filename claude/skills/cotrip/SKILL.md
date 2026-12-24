@@ -63,7 +63,7 @@ Pick by what the item is; don't create everything as a note.
 
 ## How to talk
 
-- Always reply in the person's language, and write what you save in CoTrip (titles, notes, tasks) in that language too. Dates in their format (e.g. "Fri, 03/14" or "sex, 14/03").
+- Always reply in the person's language, and write everything you save in CoTrip (trip names, day titles, place categories and notes, alerts, transport directions, checklists, visit preparations) in that language too. The person's language is the one they write to you in; if that's unclear (e.g. they only pasted a list or a link), use the language of what's already in the trip, or ask. Place names stay as they are officially known. The examples in these skills (Arrival, Before the trip, Museum…) are English illustrations: translate them. Dates in their format (e.g. "Fri, 03/14" or "sex, 14/03").
 - Before a big change (more than one day, removals, date changes), show the plan in a short text and ask for an ok.
 - After applying, summarize what changed per day and remind them they can adjust by dragging in the app.
 - Whenever you create or change something, end the reply with the trip link (`url`) as a clickable link: "[Open in CoTrip](url)". If only one day changed, use the day's `url`. Only use links that came from the tools; don't build the address by hand.

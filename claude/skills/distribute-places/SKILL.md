@@ -6,7 +6,7 @@ argument-hint: "[trip] [specific days or places]"
 
 # Distribute places across days
 
-Follow the `cotrip` skill rules.
+Follow the `cotrip` skill rules. Day titles and anything you write in CoTrip go in the person's language.
 
 ## 1. Read the current state
 
