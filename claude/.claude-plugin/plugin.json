@@ -1,7 +1,7 @@
 {
   "name": "cotrip",
   "displayName": "CoTrip",
-  "version": "0.9.0",
+  "version": "0.9.1",
   "description": "Connects Claude to CoTrip with a trip planner agent and skills to build the trip, spread places across days, link them with transport, review each day and prepare visits.",
   "author": {
     "name": "CoTrip",

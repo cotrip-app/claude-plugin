@@ -6,7 +6,7 @@ argument-hint: "[trip] [day] or booking details"
 
 # Add transport
 
-Follow the `cotrip` skill rules. A transport is always **one leg**: `from` → `to`. A route with stops becomes several transports, in order.
+Follow the `cotrip` skill rules. Write the transport text and directions (`details`) in the person's language. A transport is always **one leg**: `from` → `to`. A route with stops becomes several transports, in order.
 
 ## 1. Find the legs
 

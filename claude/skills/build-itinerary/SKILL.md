@@ -6,7 +6,7 @@ argument-hint: "[destination and dates, or list of places]"
 
 # Build an itinerary from scratch
 
-Follow the `cotrip` skill rules. The goal is a trip in CoTrip where every day makes sense on the map and on the clock, and the person only needs to adjust details.
+Follow the `cotrip` skill rules. Write the trip name, day titles, categories, notes, alerts and checklists in the person's language (the examples below are English illustrations: translate them). The goal is a trip in CoTrip where every day makes sense on the map and on the clock, and the person only needs to adjust details.
 
 ## 1. Understand the trip (one round of questions, at most)
 
@@ -26,7 +26,7 @@ If the person pasted a list or an itinerary, extract the places and confirm only
 1. `list_trips`: if there's already a trip with the same destination and dates, ask whether to use it instead of creating another.
 2. `create_trip` with a short name ("Japan 2027"), destination and dates.
 3. `get_trip` to get the day IDs.
-4. `update_day` on each day with the right city (when there's more than one) and a title that says the theme of the day ("Arrival", "Asakusa and Ueno", "Day trip to Nikko", "Return").
+4. `update_day` on each day with the right city (when there's more than one) and a title, in the person's language, that says the theme of the day ("Arrival", "Asakusa and Ueno", "Day trip to Nikko", "Return").
 
 ## 3. Places
 
